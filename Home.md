@@ -12,3 +12,7 @@ We generate random move sequences to see the maximum of these recurrence lengths
 Files Needed:
 To run this program, you need to download the zip file linked below, extract it, and then put the "rubiks" folder in a folder on your computer. Then you type in that directory's name (with no \ at the end) and that tells the program where all the files are.
 Link: [Files Link](https://drive.google.com/file/d/1-tKyTCT-CatpexSoosACA4A15bDTfiFI/view?usp=sharing)
+
+
+Credit:
+Credit goes to [Don Hatch](http://www.plunk.org/~hatch/) for the base program I used to generate the movesets for 4+ dimensional cubes [MagicCubeNdSolve](http://www.plunk.org/~hatch/MagicCubeNdSolve/MagicCubeNdSolve.java).
